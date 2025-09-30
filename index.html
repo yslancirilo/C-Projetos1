@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Documentação - Funcionalidades dos Botões</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        
+        .container {
+            background: #ffffff;
+            max-width: 800px;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+            line-height: 1.6;
+        }
+        
+        .section {
+            margin-bottom: 30px;
+            padding: 20px;
+            background: #f8f9fa;
+            border-left: 4px solid #4a90e2;
+            border-radius: 8px;
+        }
+        
+        .title {
+            color: #2c3e50;
+            font-weight: 600;
+            margin-bottom: 10px;
+            font-size: 1.1em;
+        }
+        
+        .description {
+            color: #5a6c7d;
+            margin-bottom: 8px;
+        }
+        
+        .concept {
+            color: #34495e;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="section">
+            <div class="title">Botão 1: Saudação Personalizada</div>
+            <div class="description">O que faz: Este botão pega um nome digitado pelo usuário na primeira caixa de texto (textBox1) e exibe uma mensagem de boas-vindas personalizada, como "Bem-vindo(a), [Nome]!".</div>
+            <div class="concept">Conceito principal: Demonstra a passagem de um valor (o nome) para uma função (ExibirMensagem) que retorna uma string formatada.</div>
+        </div>
+        
+        <div class="section">
+            <div class="title">Botão 2: Cálculo de Raiz Quadrada</div>
+            <div class="description">O que faz: Ele lê um número da segunda caixa de texto (textBox2), calcula sua raiz quadrada e mostra o resultado em uma etiqueta.</div>
+            <div class="concept">Conceito principal: Uso da biblioteca Math (especificamente Math.Sqrt) para realizar operações matemáticas comuns.</div>
+        </div>
+        
+        <div class="section">
+            <div class="title">Botão 3: Passagem por Valor vs. Referência</div>
+            <div class="description">O que faz: Este é um exemplo mais técnico. Ele pega um número, o envia para duas funções diferentes e mostra a diferença entre os resultados.<br>
+            IncrementarPorValor: Cria uma cópia do número, adiciona 10 a ela e retorna o resultado. O número original não é alterado.<br>
+            IncrementarPorReferencia: Modifica diretamente o número original na memória, adicionando 10 a ele.</div>
+            <div class="concept">Conceito principal: Ilustra a diferença fundamental em programação entre passar argumentos "por valor" (cópia) e "por referência" (acesso direto), um conceito importante em linguagens como C#.</div>
+        </div>
+        
+        <div class="section">
+            <div class="title">Botão 4: Divisão Segura com Parâmetro out</div>
+            <div class="description">O que faz: Pega dois números (dividendo e divisor) e realiza uma divisão. Ele verifica se o divisor é zero para evitar erros. Se a divisão for possível, ele mostra o resultado; caso contrário, exibe uma mensagem de erro.</div>
+            <div class="concept">Conceito principal: Demonstra o uso de um parâmetro out, que permite que uma função retorne mais de um valor (neste caso, um bool indicando sucesso/falha e o int com o resultado da divisão).</div>
+        </div>
+        
+        <div class="section">
+            <div class="title">Botão 5: Cálculo de Média</div>
+            <div class="description">O que faz: O usuário digita vários números separados por vírgula (ex: "10, 20, 30"). O programa separa esses números, os converte e calcula a média de todos eles.</div>
+            <div class="concept">Conceito principal: Mostra como processar uma string de entrada (Split), converter os pedaços em números e usar um parâmetro params, que permite que uma função aceite um número variável de argumentos (neste caso, para calcular a média de quantos números forem fornecidos).</div>
+        </div>
+        
+        <div class="section">
+            <div class="title">Botão 6: Calculadora Avançada</div>
+            <div class="description">O que faz: Funciona como uma calculadora. O usuário informa um operador (+, -, *, /) e uma lista de números separados por vírgula. O programa então aplica essa operação a todos os números da lista.</div>
+            <div class="concept">Conceito principal: Combina várias ideias: o uso do parâmetro params, a estrutura switch para decidir qual operação realizar e o uso de funções de agregação do LINQ (Sum, Aggregate) para calcular o resultado de forma eficiente.</div>
+        </div>
+    </div>
+</body>
+</html>
